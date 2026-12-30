@@ -1,0 +1,11 @@
+{
+  "name": "BeekeepingForgeKit",
+  "slug": "beekeepingforgekit",
+  "topic": "养蜂工具：蜂群数量估算、蜂蜜产量与留蜜量、糖浆配比、蜂箱容积与巢框数、越冬饲料估算、CLI",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 50,
+  "tests_total": 50,
+  "updated_at": "2026-12-30T15:45:02+08:00",
+  "note": "去重通过保留原名；unittest 50/50全过且全新复制目录复跑通过；三语README齐全；未发布未推送无远程"
+}
